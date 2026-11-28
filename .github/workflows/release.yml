@@ -35,6 +35,11 @@ jobs:
           files=$(awk '{print $2}' SHA256SUMS)
           extra=""
           if [ "${{ inputs.prerelease }}" = "true" ]; then extra="--prerelease"; fi
-          gh release create "v${{ inputs.version }}" $files --target main --title "Torus Apps ${{ inputs.version }}" --notes-file NOTES.md $extra
+          if gh release view "v${{ inputs.version }}" > /dev/null 2>&1; then
+            gh release upload "v${{ inputs.version }}" $files --clobber
+            gh release edit "v${{ inputs.version }}" --notes-file NOTES.md
+          else
+            gh release create "v${{ inputs.version }}" $files --target main --title "Torus Apps ${{ inputs.version }}" --notes-file NOTES.md $extra
+          fi
         env:
           GH_TOKEN: ${{ github.token }}
