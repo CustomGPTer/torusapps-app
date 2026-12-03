@@ -1,5 +1,5 @@
-Torus Apps 1.1.1.
+Torus Apps 1.1.2.
 
-- Mind Diary, the newest Torus app, now shows as installed and gets its updates when it is on your phone.
+- Countdown and Collage, the newest Torus apps, now show as installed and get their updates when they are on your phone.
 
-Installs over 1.1.0 and keeps all your settings.
+Installs over 1.1.1 and keeps all your settings.
