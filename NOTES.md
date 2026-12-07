@@ -1,7 +1,7 @@
-Torus Apps 1.1.6.
+Torus Apps 1.1.7.
 
-- Devices: every app now says which devices it's made for: phone, tablet, foldable, Android TV and watch. Tap "Devices" on an app's page to see the list, with this device marked.
-- Torus Apps works out what kind of device it's on. An app that isn't made for it is dimmed in the lists with a short note, such as "Not for this Android TV · For phone, tablet and foldable", and its page says so before you install. Everything else looks as before.
-- The device list is read from each app's own file by torusapps.com, the same as the website shows.
+- Apps updated in the background now share one notification, such as "3 apps updated: MySteps 1.0.5, Spoken 1.0.3, LocationAlarm 1.0.3", instead of one notification each.
+- Each app in it shows the date that version came out ("MySteps 1.0.5 · released 3 Dec"), so it's clear the update was published earlier and has only now been put on your phone.
+- An app updated later joins the same notification quietly, with no second sound. Tap or swipe it away and the next lot starts a fresh one.
 
-Installs over 1.1.5 and keeps all your settings.
+Installs over 1.1.6 and keeps all your settings.
