@@ -1,7 +1,7 @@
-Torus Apps 1.1.7.
+Torus Apps 1.1.8.
 
-- Apps updated in the background now share one notification, such as "3 apps updated: MySteps 1.0.5, Spoken 1.0.3, LocationAlarm 1.0.3", instead of one notification each.
-- Each app in it shows the date that version came out ("MySteps 1.0.5 · released 3 Dec"), so it's clear the update was published earlier and has only now been put on your phone.
-- An app updated later joins the same notification quietly, with no second sound. Tap or swipe it away and the next lot starts a fresh one.
+- Fix: "<App> is installed" kept appearing at the bottom of the screen every time Torus Apps opened, for updates that went on long ago. The same leftovers could also raise "updated" notifications when the daily check ran.
+- Cause: an update that needed a tap, and was then installed another way, left Android's unanswered install open. Torus Apps picked it up again on every start and announced it as if it had just finished.
+- Torus Apps now clears these leftovers quietly when it starts and after every update, and never announces an install it picked up from before it was opened.
 
-Installs over 1.1.6 and keeps all your settings.
+Installs over 1.1.7 and keeps all your settings.
