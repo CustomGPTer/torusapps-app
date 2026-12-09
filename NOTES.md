@@ -1,7 +1,9 @@
-Torus Apps 1.1.8.
+Torus Apps 1.2.0
 
-- Fix: "<App> is installed" kept appearing at the bottom of the screen every time Torus Apps opened, for updates that went on long ago. The same leftovers could also raise "updated" notifications when the daily check ran.
-- Cause: an update that needed a tap, and was then installed another way, left Android's unanswered install open. Torus Apps picked it up again on every start and announced it as if it had just finished.
-- Torus Apps now clears these leftovers quietly when it starts and after every update, and never announces an install it picked up from before it was opened.
+- Works on Android TV and Google TV: shows in the TV's app list (TV banner), needs no touch screen, and every button, card and row has a clear ring when the remote is on it (ui/Theme.kt FocusRing + stronger focus ripple).
+- On a TV the Home banner leads with the TV apps (apps made for this device come first on every device).
+- Install unknown apps: falls back to the TV's Security or Settings page when a TV has no per-app screen (openInstallSettings in ui/Parts.kt).
+- Built-in catalogue refreshed (179 packages) so Vidora TV and the other new apps are visible to Android.
+- New TvScreensTest: home, app page, updates and settings at 1080p TV size, driven with arrow keys (57 tests).
 
-Installs over 1.1.7 and keeps all your settings.
+Installs over the earlier version and keeps everything.
