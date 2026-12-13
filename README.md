@@ -12,9 +12,26 @@
 
 Browse every Torus app with its screens, release notes and X-ray, install it in one tap, and let updates look after themselves. Every file is checked against its fingerprint and signing key before it installs. No account, no adverts, no tracking.
 
-- Every app list is signed, and every download is checked against its fingerprint and the Torus signing key before it installs.
-- Automatic overnight updates on Android 12 and newer.
-- Optional Tor routing through Orbot, and a log of every request the app makes.
+### Finding apps
+
+- **Every Torus app:** The newest releases first, then every category, with beta apps kept to the end.
+- **The full X-ray:** Privacy score, advert kits, trackers, every permission, the security checks, and how each app compares with a popular rival.
+- **Screens and release notes:** The real screens for each app, and the notes for every version.
+- **Fast search:** Searches the saved list on the phone, so nothing you type is sent anywhere.
+
+### Installing and updating
+
+- **One tap to install:** Downloads resume if the signal drops. Big files wait for Wi-Fi unless you say otherwise.
+- **Automatic updates:** Checked once a day. On Android 12 and newer, apps it installed update with no tap needed.
+- **Update all:** Every waiting update in one tap, with a notification when new versions or new apps arrive.
+- **Previous versions:** Go back to an earlier version of an app if a new one doesn't suit you.
+
+### Checks before anything installs
+
+- **Signed app list:** The list of apps carries a digital signature. If anything in it has been changed, it is ignored, and an older list is never accepted over a newer one.
+- **Fingerprints:** Every file must match its exact SHA-256 fingerprint and size.
+- **Signing key:** Every file must be signed with the Torus signing key. A copy on the phone signed by anyone else is flagged as not genuine and is never updated.
+- **Law notices:** Apps that could be misused show what the law says, and ask you to tick to confirm before the first install.
 
 ## Download the Torus Apps APK
 
