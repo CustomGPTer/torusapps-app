@@ -1,8 +1,8 @@
-Torus Apps 1.3.5: apps for your TV, in one place
+Torus Apps 1.3.6: a new showcase on Home
 
-- Search has a new box, Apps for Android TVs, with every app that runs on Android TV or Google TV.
-- Three more boxes bring together apps from every category: Works offline, Open source and Watch apps.
-- Tapping a box or category further down the page now opens its list from the top.
-- Longer category names show in full on smaller phones.
+- The big cards at the top of Home now work through every app, six at a time, with a new six each hour.
+- Works offline, Open source, Watch apps and Apps for Android TVs have their own rows on Home.
+- Home's rows and category buttons are in order of size, most apps first, with beta apps last.
+- Apps made only for a TV show View on a phone, which leads to Send to TV.
 
 Installs over the earlier version and keeps everything.
