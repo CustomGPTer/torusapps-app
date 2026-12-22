@@ -14,7 +14,8 @@ Browse every Torus app with its screens, release notes and X-ray, install it in 
 
 ### Finding apps
 
-- **Every Torus app:** The newest releases first, then every category, with beta apps kept to the end.
+- **Every Torus app:** A showcase that works through every app, six an hour, then the newest releases and every category, with beta apps kept to the end.
+- **Boxes for what you need:** Works offline, Open source, Watch apps and Apps for Android TVs bring together apps from every category.
 - **The full X-ray:** Privacy score, advert kits, trackers, every permission, the security checks, and how each app compares with a popular rival.
 - **Screens and release notes:** The real screens for each app, and the notes for every version.
 - **Fast search:** Searches the saved list on the phone, so nothing you type is sent anywhere.
