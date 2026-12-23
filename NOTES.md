@@ -1,8 +1,7 @@
-Torus Apps 1.3.6: a new showcase on Home
+Torus Apps 1.3.7: the strongest encryption, in one place
 
-- The big cards at the top of Home now work through every app, six at a time, with a new six each hour.
-- Works offline, Open source, Watch apps and Apps for Android TVs have their own rows on Home.
-- Home's rows and category buttons are in order of size, most apps first, with beta apps last.
-- Apps made only for a TV show View on a phone, which leads to Send to TV.
+- A new category, Strongest encryption, brings together the 17 apps that can lock your private data with AES-256 or an equally strong cipher, using a key made from your own PIN or password.
+- It's on Search and has its own row on Home.
+- Long category names now show in full on small phones with large text.
 
 Installs over the earlier version and keeps everything.
