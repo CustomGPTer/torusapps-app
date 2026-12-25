@@ -1,7 +1,7 @@
-Torus Apps 1.3.7: the strongest encryption, in one place
+Torus Apps 1.3.8: now in eight languages
 
-- A new category, Strongest encryption, brings together the 17 apps that can lock your private data with AES-256 or an equally strong cipher, using a key made from your own PIN or password.
-- It's on Search and has its own row on Home.
-- Long category names now show in full on small phones with large text.
+- English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Torus Apps follows your phone's language, or pick one in Settings > Look > Language.
+- App descriptions and release notes stay in English, because they come straight from torusapps.com.
 
 Installs over the earlier version and keeps everything.
