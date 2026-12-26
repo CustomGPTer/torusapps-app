@@ -19,6 +19,7 @@ Browse every Torus app with its screens, release notes and X-ray, install it in 
 - **The full X-ray:** Privacy score, advert kits, trackers, every permission, the security checks, and how each app compares with a popular rival.
 - **Screens and release notes:** The real screens for each app, and the notes for every version.
 - **Fast search:** Searches the saved list on the phone, so nothing you type is sent anywhere.
+- **Twelve languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Polish, Russian, Turkish, Hindi, Indonesian and Simplified Chinese. It follows your phone, or pick one in Settings > Look.
 
 ### Installing and updating
 
