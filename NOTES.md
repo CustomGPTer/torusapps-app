@@ -1,8 +1,8 @@
-Torus Apps 1.3.9: now in twelve languages
+Torus Apps 1.4.0: play with friends offline
 
-- Four new languages: Italian, Turkish, Indonesian and Polish. That makes twelve, with English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Torus Apps follows your phone's language, or pick one in Settings > Look > Language.
-- The line under the name on the opening screen no longer runs off the sides of smaller phones in Spanish, French, Portuguese and Russian.
-- App descriptions and release notes stay in English, because they come straight from torusapps.com.
+- New category: Play with friends offline. Every game that two or more people can play together with no internet, in one place.
+- Each game there shows how many can play and how: One device, Bluetooth, Same Wi-Fi or hotspot, or On your TV.
+- Phone games come first, then TV games, then emulators. On an Android TV it shows only the games you play on the TV.
+- The new category and its labels are in all twelve languages.
 
 Installs over the earlier version and keeps everything.
